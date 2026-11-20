@@ -1,12 +1,13 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "683f8369-d5e5-4ba1-8c65-36475814aae9")
 	(paper "A4")
 	(title_block
 		(title "Power Managment")
-		(date "2024-04-16")
+		(date "2026-11-19")
+		(company "Matthew Zemlick")
 	)
 	(lib_symbols
 		(symbol "Device:C"
@@ -19,8 +20,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "C"
 				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -30,6 +35,8 @@
 			)
 			(property "Value" "C"
 				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -39,47 +46,57 @@
 			)
 			(property "Footprint" ""
 				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Unpolarized capacitor"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "cap capacitor"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "C_*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "C_0_1"
@@ -112,7 +129,7 @@
 				(pin passive line
 					(at 0 3.81 270)
 					(length 2.794)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -130,7 +147,7 @@
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 2.794)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -159,8 +176,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
 				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -169,6 +190,8 @@
 			)
 			(property "Value" "D"
 				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -177,65 +200,79 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Diode"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Sim.Device" "D"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Sim.Pins" "1=K 2=A"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "diode"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "D_0_1"
@@ -327,8 +364,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "L"
 				(at -1.27 0 90)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -337,6 +378,8 @@
 			)
 			(property "Value" "L"
 				(at 1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -345,47 +388,57 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Inductor"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "inductor choke coil reactor magnetic"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "L_0_1"
@@ -489,8 +542,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
 				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -499,6 +556,8 @@
 			)
 			(property "Value" "LED"
 				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -507,47 +566,57 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Light emitting diode"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "LED diode"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "LED_0_1"
@@ -662,8 +731,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "R"
 				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -672,6 +745,8 @@
 			)
 			(property "Value" "R_US"
 				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -680,47 +755,57 @@
 			)
 			(property "Footprint" ""
 				(at 1.016 -0.254 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Resistor, US symbol"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "R res resistor"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "R_*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "R_US_0_1"
@@ -789,7 +874,7 @@
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -807,7 +892,7 @@
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 1.27)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -829,8 +914,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
 				(at -5.842 9.906 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.0795)
@@ -840,6 +929,8 @@
 			)
 			(property "Value" "TP5410"
 				(at -5.588 7.874 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.0795)
@@ -849,29 +940,35 @@
 			)
 			(property "Footprint" "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm"
 				(at 0.762 -7.112 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "TP5410_1_0"
@@ -995,35 +1092,17 @@
 						)
 					)
 				)
-				(pin bidirectional line
-					(at 10.16 5.08 180)
-					(length 2.54)
-					(name "LX"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin power_in line
-					(at 10.16 2.54 180)
+					(at 10.16 -2.54 180)
 					(length 2.54)
-					(name "GND"
+					(name "VCC"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "7"
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1050,16 +1129,34 @@
 					)
 				)
 				(pin power_in line
-					(at 10.16 -2.54 180)
+					(at 10.16 2.54 180)
 					(length 2.54)
-					(name "VCC"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "5"
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 5.08 180)
+					(length 2.54)
+					(name "LX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1071,7 +1168,7 @@
 			(embedded_fonts no)
 		)
 		(symbol "power:GND"
-			(power)
+			(power global)
 			(pin_numbers
 				(hide yes)
 			)
@@ -1082,17 +1179,23 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#PWR"
 				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Value" "GND"
 				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1101,38 +1204,46 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "GND_0_1"
@@ -1153,7 +1264,7 @@
 				(pin power_in line
 					(at 0 0 270)
 					(length 0)
-					(name "~"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1181,6 +1292,23 @@
 			)
 		)
 		(uuid "4c56a393-9575-4629-960f-d57e9f86032c")
+	)
+	(text "Charge Rate:\n1C ~ LIPO/LI-ION Capacity (mAH * H = mA)\n\nR_prog = 700/I_bat\n\nR_prog	|	I_bat\n-------------------\n10k		|	80mA\n5k		|	140mA\n1.2k	|	580mA\n0.68k	|	1000mA"
+		(exclude_from_sim no)
+		(at 126.492 140.462 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f1b48774-09cd-4fc8-9459-89a26905d18c")
+	)
+	(junction
+		(at 133.35 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d27a497-5d37-4c9f-a744-3bf4f82f5552")
 	)
 	(junction
 		(at 179.07 99.06)
@@ -1211,6 +1339,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4e17f331-17e5-4d5e-913c-f38bfe7cb5ff")
+	)
+	(junction
+		(at 133.35 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "519dd67b-c747-488f-9ffc-b46cd9f9c257")
 	)
 	(junction
 		(at 223.52 96.52)
@@ -1418,6 +1552,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 90.17) (xy 133.35 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28ede1f4-b672-44e9-b42d-8e5d9dbc9b97")
+	)
+	(wire
+		(pts
 			(xy 59.69 69.85) (xy 59.69 72.39)
 		)
 		(stroke
@@ -1448,7 +1592,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 99.06) (xy 144.78 99.06)
+			(xy 130.81 99.06) (xy 133.35 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1475,6 +1619,16 @@
 			(type default)
 		)
 		(uuid "387c4925-1fd0-4147-baa0-7364eaaae461")
+	)
+	(wire
+		(pts
+			(xy 133.35 99.06) (xy 144.78 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38a9eb8e-203b-4789-bea4-5f7dd6204dc1")
 	)
 	(wire
 		(pts
@@ -1555,6 +1709,16 @@
 			(type default)
 		)
 		(uuid "5bf6e321-799e-478a-b665-9902a84390dc")
+	)
+	(wire
+		(pts
+			(xy 133.35 99.06) (xy 133.35 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e36e311-a9e8-478d-afef-0e2c808547ec")
 	)
 	(wire
 		(pts
@@ -1768,7 +1932,17 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 93.98) (xy 144.78 93.98)
+			(xy 133.35 93.98) (xy 144.78 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b775c52e-2afd-4526-8bcf-dbfb1f52a313")
+	)
+	(wire
+		(pts
+			(xy 130.81 93.98) (xy 133.35 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1939,12 +2113,14 @@
 		(uuid "0870e93a-83a9-4a9c-90f4-2e988c1f4f9c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 95.8933 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1961,12 +2137,14 @@
 		(uuid "0d2116e2-7b9b-4b78-a03a-adcc1f2cd81d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 48.9033 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
@@ -1983,12 +2161,14 @@
 		(uuid "2e1e4260-0ca5-43c5-b9c6-2a92bedd772e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 236.9071 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 	)
@@ -2005,12 +2185,14 @@
 		(uuid "979dde37-d519-4c91-b4d0-391639cb93b9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 191.0662 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 	)
@@ -2027,17 +2209,30 @@
 		(uuid "b598e30f-2286-42b7-8685-0f49181929af")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 46.0005 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
 			)
 		)
 	)
+	(hierarchical_label "BAT_CHRG"
+		(shape passive)
+		(at 133.35 90.17 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1f929339-16ce-45d0-8b20-3735523b08ec")
+	)
 	(hierarchical_label "BAT_PLUS"
-		(shape bidirectional)
+		(shape passive)
 		(at 223.52 90.17 90)
 		(effects
 			(font
@@ -2046,6 +2241,17 @@
 			(justify left)
 		)
 		(uuid "4e465edc-1985-4cb0-9e94-7df885f1576a")
+	)
+	(hierarchical_label "BAT_STDBY"
+		(shape passive)
+		(at 133.35 102.87 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6a1ba4b9-8ab4-4f5a-b1db-52d386b3ae2e")
 	)
 	(hierarchical_label "5V_IN"
 		(shape input)
@@ -2084,14 +2290,18 @@
 		(lib_id "Device:L")
 		(at 181.61 91.44 90)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0728fbc8-d95b-4387-a497-517d1391a4fc")
-		(property "Reference" "L1"
+		(property "Reference" "L3"
 			(at 181.61 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2100,6 +2310,8 @@
 		)
 		(property "Value" "4.7uH"
 			(at 181.61 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2108,29 +2320,35 @@
 		)
 		(property "Footprint" "Funktroniks_KC:CD43"
 			(at 181.61 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 181.61 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Inductor"
 			(at 181.61 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2140,8 +2358,14 @@
 			(uuid "478de3a2-4c33-4a68-bbff-e4d154ee9ac3")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "L3")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "L1")
 					(unit 1)
 				)
@@ -2152,13 +2376,17 @@
 		(lib_id "Device:R_US")
 		(at 113.03 96.52 270)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c8a565a-bb0c-4a62-b6f3-09b73eac4412")
-		(property "Reference" "R18"
+		(property "Reference" "R8"
 			(at 113.03 98.806 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2167,6 +2395,8 @@
 		)
 		(property "Value" "1k"
 			(at 112.522 100.838 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2175,29 +2405,35 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 112.776 97.536 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 113.03 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 113.03 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2207,8 +2443,14 @@
 			(uuid "b30f5cfc-da23-4866-b3f7-92734ea91bcf")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "R18")
 					(unit 1)
 				)
@@ -2219,23 +2461,29 @@
 		(lib_id "power:GND")
 		(at 165.1 121.92 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31e1a546-d8d6-4e9e-b609-af23bef25552")
 		(property "Reference" "#PWR026"
 			(at 165.1 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GND"
 			(at 165.1 127 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2244,37 +2492,49 @@
 		)
 		(property "Footprint" ""
 			(at 165.1 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 165.1 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 165.1 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
 			(uuid "0e3c745f-56ed-495d-8d8f-f82da2fdafcc")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "#PWR026")
 					(unit 1)
 				)
@@ -2285,23 +2545,29 @@
 		(lib_id "power:GND")
 		(at 195.58 121.92 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48988a43-7c3d-44c8-9c3a-6df949294b7f")
 		(property "Reference" "#PWR025"
 			(at 195.58 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GND"
 			(at 195.58 127 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2310,37 +2576,49 @@
 		)
 		(property "Footprint" ""
 			(at 195.58 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 195.58 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 195.58 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
 			(uuid "db45f774-a8b9-4e90-a9a5-4eadee402536")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "#PWR025")
 					(unit 1)
 				)
@@ -2351,13 +2629,17 @@
 		(lib_id "Device:C")
 		(at 208.28 105.41 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "54d32c14-e4f4-41a6-957b-77bd42062660")
-		(property "Reference" "C16"
+		(property "Reference" "C51"
 			(at 212.09 104.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2367,6 +2649,8 @@
 		)
 		(property "Value" "0.1uF"
 			(at 212.09 106.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2376,29 +2660,35 @@
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 209.2452 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 208.28 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 208.28 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2408,8 +2698,14 @@
 			(uuid "6d9d3c0b-e6b8-4162-8d40-ef9799db6658")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "C51")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "C16")
 					(unit 1)
 				)
@@ -2420,14 +2716,18 @@
 		(lib_id "Device:C")
 		(at 100.33 77.47 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "56cd3b16-56bf-46c3-af81-cac895333e56")
-		(property "Reference" "C11"
+		(property "Reference" "C32"
 			(at 104.14 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2437,6 +2737,8 @@
 		)
 		(property "Value" "0.1uF"
 			(at 104.14 78.7399 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2446,29 +2748,35 @@
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 101.2952 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 100.33 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 100.33 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2478,8 +2786,14 @@
 			(uuid "a7e05c4d-d1e7-4b3b-8212-0559df78ef8f")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "C32")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "C11")
 					(unit 1)
 				)
@@ -2490,14 +2804,18 @@
 		(lib_id "Device:D")
 		(at 135.89 63.5 180)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a0d6f73-51e1-47e3-8a53-ac584b3d2ad0")
-		(property "Reference" "D13"
+		(property "Reference" "D19"
 			(at 135.89 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2506,6 +2824,8 @@
 		)
 		(property "Value" "D"
 			(at 135.89 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2514,47 +2834,57 @@
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 135.89 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 135.89 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Diode"
 			(at 135.89 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Sim.Device" "D"
 			(at 135.89 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 135.89 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2564,8 +2894,14 @@
 			(uuid "5eaebdb1-58af-430c-bfaf-8609837eb251")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "D19")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "D13")
 					(unit 1)
 				)
@@ -2576,14 +2912,18 @@
 		(lib_id "Device:C")
 		(at 88.9 77.47 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "79003503-0cea-4a82-b1f1-9680f57a6a33")
-		(property "Reference" "C13"
+		(property "Reference" "C31"
 			(at 92.71 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2593,6 +2933,8 @@
 		)
 		(property "Value" "0.1uF"
 			(at 92.71 78.7399 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2602,29 +2944,35 @@
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 89.8652 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 88.9 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 88.9 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2634,8 +2982,14 @@
 			(uuid "69cf7c18-b296-47ca-a815-4dbc7d7e30da")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "C31")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "C13")
 					(unit 1)
 				)
@@ -2646,14 +3000,18 @@
 		(lib_id "Device:C")
 		(at 113.03 77.47 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "948926e4-f124-49b3-9c19-1067fb0b82d9")
-		(property "Reference" "C12"
+		(property "Reference" "C48"
 			(at 116.84 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2663,6 +3021,8 @@
 		)
 		(property "Value" "0.1uF"
 			(at 116.84 78.7399 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2672,29 +3032,35 @@
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 113.9952 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 113.03 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 113.03 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2704,8 +3070,14 @@
 			(uuid "0e6e756e-8e0b-4e0f-9d96-9d408bf1e840")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "C48")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "C12")
 					(unit 1)
 				)
@@ -2716,23 +3088,29 @@
 		(lib_id "power:GND")
 		(at 88.9 119.38 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "96192c17-1fd3-4d9c-ab49-53a461182aef")
 		(property "Reference" "#PWR023"
 			(at 88.9 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GND"
 			(at 88.9 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2741,37 +3119,49 @@
 		)
 		(property "Footprint" ""
 			(at 88.9 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 88.9 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 88.9 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
 			(uuid "181e5866-ccb2-4b33-b43f-9464b1ec6fb7")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "#PWR023")
 					(unit 1)
 				)
@@ -2782,14 +3172,18 @@
 		(lib_id "Device:C")
 		(at 220.98 105.41 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a414f75-c785-4c19-814a-59e3248e6792")
-		(property "Reference" "C17"
+		(property "Reference" "C52"
 			(at 224.79 104.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2799,6 +3193,8 @@
 		)
 		(property "Value" "0.1uF"
 			(at 224.79 106.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2808,29 +3204,35 @@
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 221.9452 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 220.98 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 220.98 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2840,8 +3242,14 @@
 			(uuid "c0284b48-0325-4d9b-aab1-6c54561e4712")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "C52")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "C17")
 					(unit 1)
 				)
@@ -2852,23 +3260,29 @@
 		(lib_id "power:GND")
 		(at 179.07 121.92 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bbbda0aa-4c61-41a2-b796-b33344033de6")
 		(property "Reference" "#PWR024"
 			(at 179.07 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GND"
 			(at 179.07 127 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2877,37 +3291,49 @@
 		)
 		(property "Footprint" ""
 			(at 179.07 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 179.07 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 179.07 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
 			(uuid "99aff8fc-596c-4ede-8241-11f1bb82552a")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "#PWR024")
 					(unit 1)
 				)
@@ -2918,14 +3344,18 @@
 		(lib_id "Device:C")
 		(at 179.07 105.41 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c2852fd4-16b3-4c92-aa13-2a3fac7a28e3")
-		(property "Reference" "C14"
+		(property "Reference" "C49"
 			(at 182.88 104.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2935,6 +3365,8 @@
 		)
 		(property "Value" "0.1uF"
 			(at 182.88 106.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2944,29 +3376,35 @@
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 180.0352 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 179.07 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 179.07 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2976,8 +3414,14 @@
 			(uuid "e36ff953-7bf1-47ba-be38-149322af6f0d")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "C49")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "C14")
 					(unit 1)
 				)
@@ -2988,23 +3432,29 @@
 		(lib_id "power:GND")
 		(at 139.7 121.92 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "de1f218c-b9b3-45bf-ac27-add1309998d9")
 		(property "Reference" "#PWR022"
 			(at 139.7 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Value" "GND"
 			(at 139.7 127 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3013,37 +3463,49 @@
 		)
 		(property "Footprint" ""
 			(at 139.7 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 139.7 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 			(at 139.7 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
 			(uuid "1d5a98cb-f705-4751-b55a-55a7933e62d9")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "#PWR022")
 					(unit 1)
 				)
@@ -3054,14 +3516,18 @@
 		(lib_id "Device:D")
 		(at 147.32 63.5 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e4d87939-4f20-4d37-aa64-385de1d29c8c")
-		(property "Reference" "D14"
+		(property "Reference" "D20"
 			(at 147.32 56.7026 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3070,6 +3536,8 @@
 		)
 		(property "Value" "D"
 			(at 147.32 59.2426 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3078,47 +3546,57 @@
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 147.32 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 147.32 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Diode"
 			(at 147.32 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Sim.Device" "D"
 			(at 147.32 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 147.32 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3128,8 +3606,14 @@
 			(uuid "5eaebdb1-58af-430c-bfaf-8609837eb252")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "D20")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "D14")
 					(unit 1)
 				)
@@ -3140,14 +3624,18 @@
 		(lib_id "Device:C")
 		(at 195.58 105.41 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ec934a8b-388d-4432-af6d-751d0a986a14")
-		(property "Reference" "C15"
+		(property "Reference" "C50"
 			(at 199.39 104.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3157,6 +3645,8 @@
 		)
 		(property "Value" "0.1uF"
 			(at 199.39 106.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3166,29 +3656,35 @@
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 196.5452 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 195.58 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 195.58 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3198,8 +3694,14 @@
 			(uuid "63a86e27-8429-4e80-936b-db393d6e8305")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "C50")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "C15")
 					(unit 1)
 				)
@@ -3210,13 +3712,17 @@
 		(lib_id "Device:LED")
 		(at 127 99.06 180)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "ee5b6dd4-434b-47e5-a03f-e28646f20799")
-		(property "Reference" "D15"
+		(property "Reference" "D18"
 			(at 127.508 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3225,6 +3731,8 @@
 		)
 		(property "Value" "BLUE"
 			(at 127.508 102.108 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3233,29 +3741,35 @@
 		)
 		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
 			(at 127 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 127 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Light emitting diode"
 			(at 127 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -3265,8 +3779,14 @@
 			(uuid "4d184ba7-85c2-4411-aab0-d651ed2dc0e4")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "D18")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "D15")
 					(unit 1)
 				)
@@ -3277,14 +3797,18 @@
 		(lib_id "Device:R_US")
 		(at 139.7 107.95 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f067c068-b837-47a1-8c6c-0b45e08fd795")
-		(property "Reference" "R19"
+		(property "Reference" "R9"
 			(at 142.24 106.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3294,6 +3818,8 @@
 		)
 		(property "Value" "2k7"
 			(at 142.24 109.2199 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3303,29 +3829,35 @@
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 140.716 108.204 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 139.7 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 139.7 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3335,8 +3867,14 @@
 			(uuid "efc7ccff-dc79-493f-b9cf-8659d32c4899")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "R19")
 					(unit 1)
 				)
@@ -3347,13 +3885,17 @@
 		(lib_id "Device:LED")
 		(at 127 93.98 180)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb69d36d-c4e8-4792-953c-0fe42caa2cce")
-		(property "Reference" "D12"
+		(property "Reference" "D17"
 			(at 127 89.408 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3362,6 +3904,8 @@
 		)
 		(property "Value" "RED"
 			(at 127 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3370,29 +3914,35 @@
 		)
 		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
 			(at 127 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 127 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Light emitting diode"
 			(at 127 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -3402,8 +3952,14 @@
 			(uuid "24920761-73a6-4763-a437-0f72f5667d70")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "D17")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "D12")
 					(unit 1)
 				)
@@ -3414,14 +3970,18 @@
 		(lib_id "Funktroniks_KC:TP5410")
 		(at 152.4 96.52 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe1f51c3-6d7c-4323-b90a-a096923d37e1")
-		(property "Reference" "U7"
+		(property "Reference" "U6"
 			(at 153.67 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.0795)
@@ -3430,6 +3990,8 @@
 		)
 		(property "Value" "TP5410"
 			(at 153.67 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.0795)
@@ -3438,29 +4000,35 @@
 		)
 		(property "Footprint" "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm"
 			(at 153.162 103.632 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 152.4 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 152.4 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "4"
@@ -3488,8 +4056,14 @@
 			(uuid "f6087b60-3450-47fd-9d60-77092a90e2c1")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/531c6a1e-958a-46ae-9159-53777b714148"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+			(project "LIPO_Manager_TP5410"
+				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "U7")
 					(unit 1)
 				)

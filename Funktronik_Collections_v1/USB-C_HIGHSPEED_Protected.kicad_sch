@@ -6,7 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "USB-C HIGHSPEED")
-		(date "2026-11-02")
+		(date "2026-11-19")
+		(company "Matthew Zemlick")
 	)
 	(lib_symbols
 		(symbol "Device:R_US"
@@ -1397,6 +1398,17 @@
 			(justify left)
 		)
 		(uuid "063485d4-4878-406f-8928-5a43f4744756")
+	)
+	(text "For use with STM32 MCU's that have internal control of DP pin.\nDP is pulled up internally by STM USB Control register.\nFirmware controls Enumeration of USB on PC"
+		(exclude_from_sim no)
+		(at 203.708 97.536 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ac245e77-436e-48e4-b5ca-ce229d4afa29")
 	)
 	(junction
 		(at 134.62 127)

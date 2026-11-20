@@ -1347,12 +1347,6 @@
 		(uuid "83f25038-8b39-4ffc-9da1-570a6c396287")
 	)
 	(junction
-		(at 130.81 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "98e53e2f-5752-4117-85ed-67f0f220abea")
-	)
-	(junction
 		(at 69.85 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1582,23 +1576,13 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 64.77) (xy 130.81 67.31)
+			(xy 130.81 64.77) (xy 130.81 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "67635647-7303-4c7f-a698-1488da7f3e2b")
-	)
-	(wire
-		(pts
-			(xy 130.81 67.31) (xy 130.81 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "676499d1-5237-4a51-ad25-b64cce13898e")
 	)
 	(wire
 		(pts
@@ -1862,16 +1846,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 67.31) (xy 137.16 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de0d4e67-f4e6-4a6a-89fe-5894b599625d")
-	)
-	(wire
-		(pts
 			(xy 165.1 67.31) (xy 165.1 80.01)
 		)
 		(stroke
@@ -1931,17 +1905,6 @@
 		(uuid "fa7fa407-54f0-405d-ad18-47a83b85f242")
 	)
 	(hierarchical_label "PAW_VCC"
-		(shape input)
-		(at 137.16 67.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2457883c-776b-4c0c-aa19-e8132cbe181e")
-	)
-	(hierarchical_label "PMW_VCC"
 		(shape input)
 		(at 168.91 67.31 0)
 		(effects
@@ -2110,8 +2073,8 @@
 			(uuid "ebcc74b9-dbde-41bb-830a-605f837322e3")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
 					(reference "#PWR032")
 					(unit 1)
 				)
@@ -2136,7 +2099,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "28199dad-c6e8-4d51-9522-0b120db32cd8")
-		(property "Reference" "C25"
+		(property "Reference" "C37"
 			(at 182.88 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2198,9 +2161,9 @@
 			(uuid "8c8cde34-412a-4348-8e4a-02e71056ae56")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
-					(reference "C25")
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -2282,8 +2245,8 @@
 			(uuid "f7129b1f-ed35-41e4-a71c-fca0ff5476ba")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
 					(reference "#PWR033")
 					(unit 1)
 				)
@@ -2366,8 +2329,8 @@
 			(uuid "1cb9be97-657f-48db-9f58-b465c6faced8")
 		)
 		(instances
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
 					(reference "#PWR065")
 					(unit 1)
 				)
@@ -2392,7 +2355,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40417a16-0234-4feb-a754-368bec999b69")
-		(property "Reference" "C24"
+		(property "Reference" "C36"
 			(at 168.91 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2454,9 +2417,9 @@
 			(uuid "80262d28-df09-4cd8-a6c9-b9dab8ac9abe")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
-					(reference "C24")
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -2480,7 +2443,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "41d1bc43-ac1c-4321-9b39-1307ca7e0ae6")
-		(property "Reference" "C22"
+		(property "Reference" "C34"
 			(at 45.72 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2542,9 +2505,9 @@
 			(uuid "a0a35ddb-ecc6-4db3-b8ab-eaf93a0db605")
 		)
 		(instances
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
-					(reference "C22")
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -2626,8 +2589,8 @@
 			(uuid "3d7bf2f8-a375-46d1-90c1-3093b2362e18")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
 					(reference "#PWR025")
 					(unit 1)
 				)
@@ -2710,8 +2673,8 @@
 			(uuid "41523ec8-3980-4366-b876-16ecb716065d")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
 					(reference "#PWR031")
 					(unit 1)
 				)
@@ -2794,8 +2757,8 @@
 			(uuid "c65be7d2-a26d-44a0-9fce-a6d9f9aab900")
 		)
 		(instances
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
 					(reference "#PWR063")
 					(unit 1)
 				)
@@ -2878,8 +2841,8 @@
 			(uuid "a18ca289-0e80-4163-9815-01be92671fa7")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
 					(reference "#PWR023")
 					(unit 1)
 				)
@@ -2904,7 +2867,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b7c0cb1-acd0-4637-81cd-60989eb23b77")
-		(property "Reference" "C29"
+		(property "Reference" "C39"
 			(at 259.08 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2966,9 +2929,9 @@
 			(uuid "2e8ad51d-3d7c-4180-95c1-6d290ab335d2")
 		)
 		(instances
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
-					(reference "C29")
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -3050,8 +3013,8 @@
 			(uuid "26c57190-ed88-4f21-a430-1592e4682cbe")
 		)
 		(instances
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
 					(reference "#PWR064")
 					(unit 1)
 				)
@@ -3076,7 +3039,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80d180b7-f670-4e8a-814b-485339530612")
-		(property "Reference" "C28"
+		(property "Reference" "C38"
 			(at 243.84 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3138,9 +3101,9 @@
 			(uuid "9d86389a-31e6-4ed0-94ad-465250f03bb5")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
-					(reference "C28")
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -3222,8 +3185,8 @@
 			(uuid "15bb8a5d-5137-4a5b-b9ac-a1119e5d94ce")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
 					(reference "#PWR027")
 					(unit 1)
 				)
@@ -3306,8 +3269,8 @@
 			(uuid "70640ea5-6828-44b4-be87-68f69bc35fac")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
 					(reference "#PWR028")
 					(unit 1)
 				)
@@ -3332,7 +3295,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a9b23405-93ea-45fb-b267-e570707d0169")
-		(property "Reference" "U6"
+		(property "Reference" "U7"
 			(at 219.71 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3395,9 +3358,9 @@
 			(uuid "3a7d4e61-eebf-4d1b-8ef6-8d1205ba521b")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
-					(reference "U6")
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -3479,8 +3442,8 @@
 			(uuid "dfb98756-8d69-46b8-85cc-9578c91d0528")
 		)
 		(instances
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
 					(reference "#PWR062")
 					(unit 1)
 				)
@@ -3505,7 +3468,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b81fed99-699b-420c-b170-acb09c0d5b25")
-		(property "Reference" "R17"
+		(property "Reference" "R11"
 			(at 133.35 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3567,9 +3530,9 @@
 			(uuid "39e072d5-b224-4e8e-96ec-803e11bdcb18")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
-					(reference "R17")
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -3651,8 +3614,8 @@
 			(uuid "f126c890-5a59-4f3a-a675-68d6f5f6ab6c")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
 					(reference "#PWR026")
 					(unit 1)
 				)
@@ -3676,7 +3639,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c65c7729-5f34-487f-8d00-0f7a54fd832d")
-		(property "Reference" "R16"
+		(property "Reference" "R10"
 			(at 104.902 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3738,9 +3701,9 @@
 			(uuid "f03130f3-e9fe-4106-8dd7-cae69c1e95cf")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
-					(reference "R16")
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -3822,8 +3785,8 @@
 			(uuid "0b46f90e-c0ee-47fc-b773-2390c376bd14")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
 					(reference "#PWR029")
 					(unit 1)
 				)
@@ -3906,8 +3869,8 @@
 			(uuid "87f0a2b1-c834-4d2d-bbe2-5cb46eb69e3e")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
 					(reference "#PWR030")
 					(unit 1)
 				)
@@ -3932,7 +3895,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e3b95922-0407-4622-bc91-7cc9207df046")
-		(property "Reference" "C23"
+		(property "Reference" "C35"
 			(at 123.19 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3994,9 +3957,9 @@
 			(uuid "7d4fb205-f605-4e31-953d-9035061a9d46")
 		)
 		(instances
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
-					(reference "C23")
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -4020,7 +3983,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ee9b73b9-ed80-4a00-b057-632d9adb1ade")
-		(property "Reference" "C21"
+		(property "Reference" "C33"
 			(at 31.75 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4082,9 +4045,9 @@
 			(uuid "d7f34372-cf48-4b72-8980-f602d09a68b1")
 		)
 		(instances
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
-					(reference "C21")
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -4108,7 +4071,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "febe8c6e-c6e6-4f6f-bff6-3a4044e8eb2d")
-		(property "Reference" "U4"
+		(property "Reference" "U5"
 			(at 92.71 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4210,9 +4173,9 @@
 			(uuid "79a481a6-5afc-4728-89fe-7c06f0be0227")
 		)
 		(instances
-			(project ""
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
-					(reference "U4")
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -4294,8 +4257,8 @@
 			(uuid "19c5855d-a509-48d7-b22b-63ac75c8d740")
 		)
 		(instances
-			(project "Funktronik_Design_Collection"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/c9d3903d-ccab-4a8f-bb81-f8af9279273a"
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
 					(reference "#PWR024")
 					(unit 1)
 				)
@@ -4308,10 +4271,4 @@
 			)
 		)
 	)
-	(sheet_instances
-		(path "/"
-			(page "1")
-		)
-	)
-	(embedded_fonts no)
 )

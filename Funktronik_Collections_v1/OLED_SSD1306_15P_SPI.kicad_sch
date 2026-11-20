@@ -1759,7 +1759,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ea5d60a-9e07-4105-8671-ce7d947b5fac")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR021"
 			(at 190.5 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -1823,9 +1823,9 @@
 					(unit 1)
 				)
 			)
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/690f813f-fe3e-40bf-b810-d6c935cbb3a6"
-					(reference "#PWR020")
+			(project "goHard_Null_Pointer_Keypad_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/564985b8-ca1f-4af9-b4dc-57a4591f8f5b"
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -1911,8 +1911,8 @@
 					(unit 1)
 				)
 			)
-			(project ""
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/690f813f-fe3e-40bf-b810-d6c935cbb3a6"
+			(project "goHard_Null_Pointer_Keypad_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/564985b8-ca1f-4af9-b4dc-57a4591f8f5b"
 					(reference "C13")
 					(unit 1)
 				)
@@ -1930,7 +1930,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "35b458bf-f76f-4656-90dc-94779e6e3c66")
-		(property "Reference" "C9"
+		(property "Reference" "C10"
 			(at 121.158 67.564 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1998,9 +1998,9 @@
 					(unit 1)
 				)
 			)
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/690f813f-fe3e-40bf-b810-d6c935cbb3a6"
-					(reference "C9")
+			(project "goHard_Null_Pointer_Keypad_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/564985b8-ca1f-4af9-b4dc-57a4591f8f5b"
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -2017,7 +2017,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3776a61d-874e-4bce-be01-9b59bff3042f")
-		(property "Reference" "C10"
+		(property "Reference" "C9"
 			(at 122.428 62.484 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2083,9 +2083,9 @@
 					(unit 1)
 				)
 			)
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/690f813f-fe3e-40bf-b810-d6c935cbb3a6"
-					(reference "C10")
+			(project "goHard_Null_Pointer_Keypad_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/564985b8-ca1f-4af9-b4dc-57a4591f8f5b"
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -2103,7 +2103,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5ef4e42d-f015-4212-a9c6-469ba69a2caf")
-		(property "Reference" "U2"
+		(property "Reference" "U1"
 			(at 156.21 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2210,6 +2210,12 @@
 					(unit 1)
 				)
 			)
+			(project "goHard_Null_Pointer_Keypad_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/564985b8-ca1f-4af9-b4dc-57a4591f8f5b"
+					(reference "U1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -2292,8 +2298,8 @@
 					(unit 1)
 				)
 			)
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/690f813f-fe3e-40bf-b810-d6c935cbb3a6"
+			(project "goHard_Null_Pointer_Keypad_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/564985b8-ca1f-4af9-b4dc-57a4591f8f5b"
 					(reference "C8")
 					(unit 1)
 				)
@@ -2311,7 +2317,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "937aa078-55d7-4bcd-ba16-2a101fd742f8")
-		(property "Reference" "R10"
+		(property "Reference" "R7"
 			(at 122.428 73.152 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2377,9 +2383,9 @@
 					(unit 1)
 				)
 			)
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/690f813f-fe3e-40bf-b810-d6c935cbb3a6"
-					(reference "R10")
+			(project "goHard_Null_Pointer_Keypad_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/564985b8-ca1f-4af9-b4dc-57a4591f8f5b"
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -2465,8 +2471,8 @@
 					(unit 1)
 				)
 			)
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/690f813f-fe3e-40bf-b810-d6c935cbb3a6"
+			(project "goHard_Null_Pointer_Keypad_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/564985b8-ca1f-4af9-b4dc-57a4591f8f5b"
 					(reference "C11")
 					(unit 1)
 				)
@@ -2485,7 +2491,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ae5528bb-1545-43e0-b719-5c64c7182207")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR022"
 			(at 190.5 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -2549,9 +2555,9 @@
 					(unit 1)
 				)
 			)
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/690f813f-fe3e-40bf-b810-d6c935cbb3a6"
-					(reference "#PWR021")
+			(project "goHard_Null_Pointer_Keypad_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/564985b8-ca1f-4af9-b4dc-57a4591f8f5b"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -2637,8 +2643,8 @@
 					(unit 1)
 				)
 			)
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/690f813f-fe3e-40bf-b810-d6c935cbb3a6"
+			(project "goHard_Null_Pointer_Keypad_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/564985b8-ca1f-4af9-b4dc-57a4591f8f5b"
 					(reference "C7")
 					(unit 1)
 				)
@@ -2721,8 +2727,8 @@
 					(unit 1)
 				)
 			)
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/690f813f-fe3e-40bf-b810-d6c935cbb3a6"
+			(project "goHard_Null_Pointer_Keypad_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/564985b8-ca1f-4af9-b4dc-57a4591f8f5b"
 					(reference "#PWR019")
 					(unit 1)
 				)
@@ -2809,8 +2815,8 @@
 					(unit 1)
 				)
 			)
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/690f813f-fe3e-40bf-b810-d6c935cbb3a6"
+			(project "goHard_Null_Pointer_Keypad_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/564985b8-ca1f-4af9-b4dc-57a4591f8f5b"
 					(reference "C12")
 					(unit 1)
 				)
@@ -2829,7 +2835,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d691e0c3-bb34-4cb1-8adb-13bcb6d049c0")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR020"
 			(at 105.41 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -2893,18 +2899,12 @@
 					(unit 1)
 				)
 			)
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/690f813f-fe3e-40bf-b810-d6c935cbb3a6"
-					(reference "#PWR018")
+			(project "goHard_Null_Pointer_Keypad_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/564985b8-ca1f-4af9-b4dc-57a4591f8f5b"
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(sheet_instances
-		(path "/"
-			(page "1")
-		)
-	)
-	(embedded_fonts no)
 )
