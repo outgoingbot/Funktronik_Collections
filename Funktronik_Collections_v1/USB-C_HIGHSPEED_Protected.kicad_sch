@@ -10,6 +10,161 @@
 		(company "Matthew Zemlick")
 	)
 	(lib_symbols
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R_US"
 			(pin_numbers
 				(hide yes)
@@ -1377,8 +1532,8 @@
 		)
 	)
 	(rectangle
-		(start 189.23 25.4)
-		(end 256.54 69.215)
+		(start 180.34 25.4)
+		(end 274.32 69.215)
 		(stroke
 			(width 0)
 			(type dash)
@@ -1390,7 +1545,7 @@
 	)
 	(text "ESD Protection\nUSB Circuit Depends on STM32 Variant (See ST Document AN4879)\n"
 		(exclude_from_sim no)
-		(at 189.992 28.448 0)
+		(at 181.102 28.448 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1411,6 +1566,12 @@
 		(uuid "ac245e77-436e-48e4-b5ca-ce229d4afa29")
 	)
 	(junction
+		(at 223.52 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "093c5a65-8287-4af1-be27-92d1afd5b163")
+	)
+	(junction
 		(at 134.62 127)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1429,6 +1590,18 @@
 		(uuid "68e3ce61-e7b3-40a5-8af6-9707b49c8c3a")
 	)
 	(junction
+		(at 223.52 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "86de8fe8-fd64-4b18-a77a-6e121c0f7aa4")
+	)
+	(junction
+		(at 247.65 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a24dfbf8-332a-4aa7-81ff-396378d0e62d")
+	)
+	(junction
 		(at 129.54 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1441,22 +1614,20 @@
 		(uuid "b3fb74f4-8d78-460d-bd98-0ef00a8d0137")
 	)
 	(junction
-		(at 182.88 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cc3649e7-31b1-4d25-a6ee-57ed2ad1139e")
-	)
-	(junction
 		(at 129.54 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cd9a235d-3741-4a6a-92dc-7d872319e69b")
 	)
-	(junction
-		(at 182.88 97.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e3349d01-d2a4-4e90-a161-ff9cee62dc44")
+	(wire
+		(pts
+			(xy 223.52 50.8) (xy 223.52 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03a0e645-f159-43fc-8e22-b3960509656f")
 	)
 	(wire
 		(pts
@@ -1470,13 +1641,23 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 97.79) (xy 186.69 97.79)
+			(xy 223.52 50.8) (xy 226.06 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "094f38f6-13e2-40e7-b189-c8d3ba495986")
+		(uuid "0544490e-5419-46a7-892c-16b61df6d00f")
+	)
+	(wire
+		(pts
+			(xy 214.63 35.56) (xy 247.65 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09222752-f256-4ce6-896c-06bd03f98d76")
 	)
 	(wire
 		(pts
@@ -1520,13 +1701,33 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 45.72) (xy 234.95 45.72)
+			(xy 247.65 35.56) (xy 260.35 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29b2e408-8c6a-443a-977b-0c0713a273b6")
+	)
+	(wire
+		(pts
+			(xy 219.71 48.26) (xy 223.52 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "30eeb856-c6c6-4029-94e6-af84c21bc089")
+	)
+	(wire
+		(pts
+			(xy 223.52 48.26) (xy 226.06 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "339434a0-7c53-4bb4-b57b-259d92c13c28")
 	)
 	(wire
 		(pts
@@ -1547,16 +1748,6 @@
 			(type default)
 		)
 		(uuid "3785d8e6-84ea-4ad8-b0e5-a52757479c6c")
-	)
-	(wire
-		(pts
-			(xy 182.88 88.9) (xy 182.88 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d69b4b8-6696-42b7-8e55-ebf95f671b44")
 	)
 	(wire
 		(pts
@@ -1610,23 +1801,13 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 92.71) (xy 182.88 92.71)
+			(xy 129.54 92.71) (xy 186.69 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "90e6d54f-1df6-47fe-8284-35d9fccf363c")
-	)
-	(wire
-		(pts
-			(xy 182.88 92.71) (xy 186.69 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "931d8225-bab9-4088-8b16-3023fb7dedab")
 	)
 	(wire
 		(pts
@@ -1650,6 +1831,16 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 35.56) (xy 247.65 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dfa3475-4077-4222-83a4-30ad7879c35f")
+	)
+	(wire
+		(pts
 			(xy 134.62 105.41) (xy 134.62 127)
 		)
 		(stroke
@@ -1660,7 +1851,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 45.72) (xy 218.44 45.72)
+			(xy 203.2 48.26) (xy 209.55 48.26)
 		)
 		(stroke
 			(width 0)
@@ -1700,17 +1891,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 97.79) (xy 182.88 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be02eef9-9d49-4036-9300-8d84e3fb95f5")
-	)
-	(wire
-		(pts
-			(xy 129.54 97.79) (xy 182.88 97.79)
+			(xy 129.54 97.79) (xy 186.69 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1750,6 +1931,26 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 43.18) (xy 214.63 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdc09663-6ab9-49dd-9d21-d3c90dd02224")
+	)
+	(wire
+		(pts
+			(xy 247.65 46.99) (xy 247.65 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce37105d-fe1d-4696-8f76-8cca350f3d41")
+	)
+	(wire
+		(pts
 			(xy 91.44 105.41) (xy 85.09 105.41)
 		)
 		(stroke
@@ -1760,7 +1961,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 48.26) (xy 234.95 48.26)
+			(xy 219.71 50.8) (xy 223.52 50.8)
 		)
 		(stroke
 			(width 0)
@@ -1780,7 +1981,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 53.34) (xy 223.52 60.96)
+			(xy 214.63 55.88) (xy 214.63 60.96)
 		)
 		(stroke
 			(width 0)
@@ -1790,7 +1991,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 48.26) (xy 218.44 48.26)
+			(xy 203.2 50.8) (xy 209.55 50.8)
 		)
 		(stroke
 			(width 0)
@@ -1817,6 +2018,16 @@
 			(type default)
 		)
 		(uuid "f46e1222-945b-43a6-8b11-cd2fca7c11de")
+	)
+	(wire
+		(pts
+			(xy 223.52 45.72) (xy 223.52 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4a7e5e6-8b7c-4111-8bf5-34ee25b424cc")
 	)
 	(wire
 		(pts
@@ -1848,9 +2059,9 @@
 		)
 		(uuid "2cfed939-f88c-4c46-b4aa-881cd46fa34a")
 	)
-	(global_label "USB_DP"
+	(global_label "USB_DP_PIN"
 		(shape bidirectional)
-		(at 212.09 48.26 180)
+		(at 203.2 50.8 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1860,7 +2071,7 @@
 		)
 		(uuid "21401c68-31f8-4f6b-90f8-9015bb6c8c94")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.6759 48.26 0)
+			(at 191.7859 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1873,7 +2084,7 @@
 		)
 	)
 	(global_label "VBUS"
-		(shape output)
+		(shape passive)
 		(at 158.75 82.55 0)
 		(fields_autoplaced yes)
 		(effects
@@ -1896,7 +2107,7 @@
 			)
 		)
 	)
-	(global_label "USB_DN"
+	(global_label "USB_DN_PIN"
 		(shape bidirectional)
 		(at 186.69 92.71 0)
 		(fields_autoplaced yes)
@@ -1908,7 +2119,7 @@
 		)
 		(uuid "22f1b90c-c6bd-4d57-aced-76b8abb097fd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 198.1646 92.71 0)
+			(at 202.3375 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1922,7 +2133,7 @@
 	)
 	(global_label "USB_DN"
 		(shape bidirectional)
-		(at 234.95 45.72 0)
+		(at 226.06 48.26 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1932,7 +2143,7 @@
 		)
 		(uuid "5bd6832b-4af0-4e26-8386-4deef6c3bcd5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 246.4246 45.72 0)
+			(at 237.5346 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1944,7 +2155,7 @@
 			)
 		)
 	)
-	(global_label "USB_DP"
+	(global_label "USB_DP_PIN"
 		(shape bidirectional)
 		(at 186.69 97.79 0)
 		(fields_autoplaced yes)
@@ -1956,7 +2167,7 @@
 		)
 		(uuid "68c3d144-133f-4986-9adf-55329f760795")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 198.1041 97.79 0)
+			(at 202.277 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1968,9 +2179,9 @@
 			)
 		)
 	)
-	(global_label "USB_DN"
+	(global_label "USB_DN_PIN"
 		(shape bidirectional)
-		(at 212.09 45.72 180)
+		(at 203.2 48.26 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1980,7 +2191,7 @@
 		)
 		(uuid "b52bf8a2-568d-40c1-9751-87304ac1f3d6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.6154 45.72 0)
+			(at 191.7254 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1994,7 +2205,7 @@
 	)
 	(global_label "USB_DP"
 		(shape bidirectional)
-		(at 234.95 48.26 0)
+		(at 226.06 50.8 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2004,7 +2215,31 @@
 		)
 		(uuid "c8180b09-ebb3-494e-8644-96b21c7707fc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 246.3641 48.26 0)
+			(at 237.4741 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "VBUS"
+		(shape passive)
+		(at 260.35 35.56 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f7a4cefa-47cd-4ea9-b413-6b2f0a19fca2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 268.2338 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2018,7 +2253,7 @@
 	)
 	(hierarchical_label "USB_DP"
 		(shape bidirectional)
-		(at 182.88 100.33 270)
+		(at 223.52 53.34 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2040,7 +2275,7 @@
 	)
 	(hierarchical_label "USB_DN"
 		(shape bidirectional)
-		(at 182.88 88.9 90)
+		(at 223.52 45.72 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2072,7 +2307,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "069849b2-d04a-4a39-bfec-797800888e04")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR014"
 			(at 134.62 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -2130,9 +2365,9 @@
 			(uuid "632b908b-b70a-4364-b1e1-63bfb1618d9c")
 		)
 		(instances
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/502020ce-b5d8-482c-a322-b95356cbc736"
-					(reference "#PWR07")
+			(project "goHard_Null_Pointer_USB_Buttons_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/374b34cd-2c0b-46d5-a4fd-a85bec30da4f"
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -2215,8 +2450,8 @@
 			(uuid "5221d8ae-2d96-41d3-9756-80ccb4426505")
 		)
 		(instances
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/502020ce-b5d8-482c-a322-b95356cbc736"
+			(project "goHard_Null_Pointer_USB_Buttons_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/374b34cd-2c0b-46d5-a4fd-a85bec30da4f"
 					(reference "F1")
 					(unit 1)
 				)
@@ -2231,7 +2466,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 223.52 60.96 0)
+		(at 214.63 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2241,8 +2476,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08fd5083-2edf-4c4d-89bb-3123b76a7e72")
-		(property "Reference" "#PWR08"
-			(at 223.52 67.31 0)
+		(property "Reference" "#PWR015"
+			(at 214.63 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2253,7 +2488,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 223.52 66.04 0)
+			(at 214.63 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2263,7 +2498,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.52 60.96 0)
+			(at 214.63 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2274,7 +2509,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 60.96 0)
+			(at 214.63 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2285,7 +2520,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 223.52 60.96 0)
+			(at 214.63 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2299,6 +2534,12 @@
 			(uuid "c2f9e805-90b7-4cd8-a6c0-167033fb6ad2")
 		)
 		(instances
+			(project "goHard_Null_Pointer_USB_Buttons_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/374b34cd-2c0b-46d5-a4fd-a85bec30da4f"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
 			(project "USB-C_HIGHSPEED_Protected"
 				(path "/f0ccdbab-7ec7-4de1-afa5-48a4cfc77e8b"
 					(reference "#PWR08")
@@ -2319,7 +2560,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2d6636a2-8402-403a-959e-b5dd157c89a6")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR012"
 			(at 73.66 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -2377,15 +2618,93 @@
 			(uuid "8f5e6b03-becb-44f5-a8d7-d4ae05e4939a")
 		)
 		(instances
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/502020ce-b5d8-482c-a322-b95356cbc736"
-					(reference "#PWR05")
+			(project "goHard_Null_Pointer_USB_Buttons_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/374b34cd-2c0b-46d5-a4fd-a85bec30da4f"
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
 			(project "USB-C_HIGHSPEED_Protected"
 				(path "/f0ccdbab-7ec7-4de1-afa5-48a4cfc77e8b"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 247.65 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3c31adc7-fe4a-489a-8056-0799b8afd07a")
+		(property "Reference" "#PWR016"
+			(at 247.65 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 247.65 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 247.65 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 247.65 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "57f16dc9-c4fc-41a1-b9c5-1b1a52eda2e0")
+		)
+		(instances
+			(project "goHard_Null_Pointer_USB_Buttons_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/374b34cd-2c0b-46d5-a4fd-a85bec30da4f"
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -2403,7 +2722,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "43ecdbb0-eed0-45de-83d8-69ec20b616f5")
-		(property "Reference" "R10"
+		(property "Reference" "R5"
 			(at 76.2 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2465,9 +2784,9 @@
 			(uuid "e001559a-d269-46cc-aeb4-ec483b5a4865")
 		)
 		(instances
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/502020ce-b5d8-482c-a322-b95356cbc736"
-					(reference "R10")
+			(project "goHard_Null_Pointer_USB_Buttons_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/374b34cd-2c0b-46d5-a4fd-a85bec30da4f"
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -2491,7 +2810,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5ddb1852-fcce-44d6-a2d0-8108fb6524bc")
-		(property "Reference" "J7"
+		(property "Reference" "J2"
 			(at 109.22 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2605,9 +2924,9 @@
 			(uuid "8cfe7667-db25-4332-b405-c62c7a4fc176")
 		)
 		(instances
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/502020ce-b5d8-482c-a322-b95356cbc736"
-					(reference "J7")
+			(project "goHard_Null_Pointer_USB_Buttons_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/374b34cd-2c0b-46d5-a4fd-a85bec30da4f"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -2621,7 +2940,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 223.52 45.72 0)
+		(at 214.63 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2629,10 +2948,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5f8b4874-7421-4997-b55d-b23676d5a73f")
 		(property "Reference" "U1"
-			(at 225.1711 38.1 0)
+			(at 199.644 40.132 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2643,7 +2961,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 225.1711 40.64 0)
+			(at 199.644 42.672 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2654,7 +2972,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 224.79 52.07 0)
+			(at 215.9 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2667,7 +2985,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
-			(at 224.79 53.975 0)
+			(at 215.9 56.515 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2679,7 +2997,7 @@
 			)
 		)
 		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
-			(at 223.52 45.72 0)
+			(at 214.63 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2708,6 +3026,12 @@
 			(uuid "ed3b11a5-f529-487d-ae0c-7131abe907c4")
 		)
 		(instances
+			(project "goHard_Null_Pointer_USB_Buttons_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/374b34cd-2c0b-46d5-a4fd-a85bec30da4f"
+					(reference "U1")
+					(unit 1)
+				)
+			)
 			(project "USB-C_HIGHSPEED_Protected"
 				(path "/f0ccdbab-7ec7-4de1-afa5-48a4cfc77e8b"
 					(reference "U1")
@@ -2728,7 +3052,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "65ecc85a-7a22-4bb9-aade-6143d979adea")
-		(property "Reference" "R9"
+		(property "Reference" "R4"
 			(at 67.31 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2790,9 +3114,9 @@
 			(uuid "da6c3399-0be9-41d6-9196-04474a8ea694")
 		)
 		(instances
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/502020ce-b5d8-482c-a322-b95356cbc736"
-					(reference "R9")
+			(project "goHard_Null_Pointer_USB_Buttons_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/374b34cd-2c0b-46d5-a4fd-a85bec30da4f"
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -2816,7 +3140,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c803921-5efc-4ea1-b791-268ddc63e70d")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR013"
 			(at 85.09 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -2874,9 +3198,9 @@
 			(uuid "6fb9ee9c-e622-40c9-9ba9-d0f4b3fc557d")
 		)
 		(instances
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/502020ce-b5d8-482c-a322-b95356cbc736"
-					(reference "#PWR06")
+			(project "goHard_Null_Pointer_USB_Buttons_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/374b34cd-2c0b-46d5-a4fd-a85bec30da4f"
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -2900,7 +3224,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b8d0e250-6515-4428-adf9-d6b56d191820")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR011"
 			(at 64.77 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -2958,9 +3282,9 @@
 			(uuid "abce85db-5f0d-4718-9392-cc8870dfaafd")
 		)
 		(instances
-			(project "goHard_x67_Mainboard_v1"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/502020ce-b5d8-482c-a322-b95356cbc736"
-					(reference "#PWR04")
+			(project "goHard_Null_Pointer_USB_Buttons_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/374b34cd-2c0b-46d5-a4fd-a85bec30da4f"
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -2972,10 +3296,108 @@
 			)
 		)
 	)
-	(sheet_instances
-		(path "/"
-			(page "1")
+	(symbol
+		(lib_id "Device:C")
+		(at 247.65 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f6f2ce49-1e93-46d9-b8c2-422c0c020e43")
+		(property "Reference" "C4"
+			(at 251.46 41.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 251.46 44.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 248.6152 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 247.65 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 247.65 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 247.65 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "052dc916-0d80-44f6-866b-f52d8472a967")
+		)
+		(pin "1"
+			(uuid "ef1f53bb-baa3-43e4-ad70-e5d7a6075920")
+		)
+		(instances
+			(project "goHard_Null_Pointer_USB_Buttons_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/374b34cd-2c0b-46d5-a4fd-a85bec30da4f"
+					(reference "C4")
+					(unit 1)
+				)
+			)
 		)
 	)
-	(embedded_fonts no)
 )

@@ -2015,7 +2015,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2809671d-4ca7-46d9-b638-c1252c759794")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR090"
 			(at 240.03 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -2075,7 +2075,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "#PWR032")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -2099,7 +2099,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "28199dad-c6e8-4d51-9522-0b120db32cd8")
-		(property "Reference" "C37"
+		(property "Reference" "C32"
 			(at 182.88 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2163,7 +2163,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "C37")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -2187,7 +2187,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "389760ae-a981-4200-9d27-604cb5307da5")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR091"
 			(at 240.03 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -2247,7 +2247,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "#PWR033")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -2271,7 +2271,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c5c9ddc-e7d4-49d1-b19f-cb4704275e19")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR092"
 			(at 255.27 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -2331,7 +2331,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "#PWR065")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -2355,7 +2355,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40417a16-0234-4feb-a754-368bec999b69")
-		(property "Reference" "C36"
+		(property "Reference" "C31"
 			(at 168.91 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2419,7 +2419,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "C36")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -2443,7 +2443,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "41d1bc43-ac1c-4321-9b39-1307ca7e0ae6")
-		(property "Reference" "C34"
+		(property "Reference" "C29"
 			(at 45.72 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2507,7 +2507,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "C34")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -2531,7 +2531,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "493d9451-865e-41ee-b248-62aa24b76dc1")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR081"
 			(at 69.85 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -2591,7 +2591,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "#PWR025")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -2615,7 +2615,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "621914e0-0d0a-4ce0-8305-91cda4c6c5e2")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR089"
 			(at 219.71 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -2675,7 +2675,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "#PWR031")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -2699,7 +2699,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "64acac0c-e1ca-4ebb-b6a0-1e664e70aebd")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR079"
 			(at 41.91 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -2759,7 +2759,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "#PWR063")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -2783,7 +2783,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "66914a6a-c075-40e9-969d-43be3184a39b")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR083"
 			(at 110.49 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -2843,7 +2843,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "#PWR023")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -2867,7 +2867,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b7c0cb1-acd0-4637-81cd-60989eb23b77")
-		(property "Reference" "C39"
+		(property "Reference" "C34"
 			(at 259.08 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2931,7 +2931,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "C39")
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -2955,7 +2955,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6c524c0f-3d7b-4a43-93be-a71734fea9dd")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR084"
 			(at 119.38 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -3015,7 +3015,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "#PWR064")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -3039,7 +3039,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80d180b7-f670-4e8a-814b-485339530612")
-		(property "Reference" "C38"
+		(property "Reference" "C33"
 			(at 243.84 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3103,7 +3103,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "C38")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -3127,7 +3127,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "894d2228-ff7f-4a89-aa1d-bc1f4383761c")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR085"
 			(at 130.81 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3187,7 +3187,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "#PWR027")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -3211,7 +3211,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9eb3a237-3035-4fb2-83d8-a143f45b50d8")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR086"
 			(at 165.1 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3271,7 +3271,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "#PWR028")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -3384,7 +3384,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b62d5316-68e6-4d6c-b07c-a5b8c489728b")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR078"
 			(at 27.94 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -3444,7 +3444,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "#PWR062")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -3468,7 +3468,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b81fed99-699b-420c-b170-acb09c0d5b25")
-		(property "Reference" "R11"
+		(property "Reference" "R14"
 			(at 133.35 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3532,7 +3532,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "R11")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -3556,7 +3556,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "baec68dd-3e3f-41ee-b543-2ea9f71920e4")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR082"
 			(at 76.2 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -3616,7 +3616,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "#PWR026")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -3639,7 +3639,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c65c7729-5f34-487f-8d00-0f7a54fd832d")
-		(property "Reference" "R10"
+		(property "Reference" "R13"
 			(at 104.902 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3703,7 +3703,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "R10")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -3727,7 +3727,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c837c074-52ed-4a31-a673-d1f08f99a7f8")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR087"
 			(at 165.1 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -3787,7 +3787,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "#PWR029")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -3811,7 +3811,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ded30f92-2a55-4496-9966-688572cd8bf3")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR088"
 			(at 200.66 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3871,7 +3871,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "#PWR030")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -3895,7 +3895,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e3b95922-0407-4622-bc91-7cc9207df046")
-		(property "Reference" "C35"
+		(property "Reference" "C30"
 			(at 123.19 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3959,7 +3959,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "C35")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -3983,7 +3983,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ee9b73b9-ed80-4a00-b057-632d9adb1ade")
-		(property "Reference" "C33"
+		(property "Reference" "C28"
 			(at 31.75 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4047,7 +4047,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "C33")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -4071,7 +4071,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "febe8c6e-c6e6-4f6f-bff6-3a4044e8eb2d")
-		(property "Reference" "U5"
+		(property "Reference" "U6"
 			(at 92.71 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4175,7 +4175,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "U5")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -4199,7 +4199,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fff9619b-64ce-4aae-a751-6f28eb7ae338")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR080"
 			(at 67.31 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4259,7 +4259,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/e7cf5deb-09d9-4135-85c9-6e9435c28b5f"
-					(reference "#PWR024")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)

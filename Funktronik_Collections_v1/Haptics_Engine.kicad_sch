@@ -349,7 +349,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Driver_Haptic:DRV2605LDGS"
+		(symbol "Driver:DRV2605LDGS"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -377,7 +377,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "Package_SO:VSSOP-10_3x3mm_P0.5mm"
+			(property "Footprint" "Package_SO:TSSOP-10_3x3mm_P0.5mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -400,7 +400,7 @@
 					)
 				)
 			)
-			(property "Description" "Haptic driver for LRAs and ERMs with effect library, 2-5.2V, VSSOP-10"
+			(property "Description" "Haptic driver for LRAs and ERMs with effect library, 2-5.2V, TSSOP-10 (Texas DGS0010A / VSSOP)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -422,7 +422,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "VSSOP*3x3mm*P0.5mm*"
+			(property "ki_fp_filters" "*TSSOP*3x3mm?P0.5mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1512,7 +1512,7 @@
 		(uuid "2d4365e8-5387-4f4c-8a24-d0b8594e40a6")
 	)
 	(hierarchical_label "+5V"
-		(shape input)
+		(shape passive)
 		(at 185.42 64.77 0)
 		(effects
 			(font
@@ -1545,7 +1545,7 @@
 		(uuid "a3b6b829-bbcf-4847-b0a9-e48e459ab81c")
 	)
 	(hierarchical_label "VCC"
-		(shape input)
+		(shape passive)
 		(at 118.11 63.5 0)
 		(effects
 			(font
@@ -1556,7 +1556,7 @@
 		(uuid "b75b14ab-c1b5-4f53-bb5f-b7ad713e41ba")
 	)
 	(hierarchical_label "HAPTIC_SDA"
-		(shape input)
+		(shape bidirectional)
 		(at 146.05 73.66 90)
 		(effects
 			(font
@@ -1567,7 +1567,7 @@
 		(uuid "e567b6a8-267c-4132-8fe9-dc244c610c0d")
 	)
 	(hierarchical_label "HAPTIC_SCL"
-		(shape input)
+		(shape bidirectional)
 		(at 142.24 73.66 90)
 		(effects
 			(font
@@ -1578,7 +1578,7 @@
 		(uuid "f22a7e6f-750b-410f-9127-78dcf28415ec")
 	)
 	(hierarchical_label "GND"
-		(shape input)
+		(shape passive)
 		(at 173.99 110.49 180)
 		(effects
 			(font
@@ -1668,6 +1668,12 @@
 					(unit 1)
 				)
 			)
+			(project "Haptics_Engine"
+				(path "/df097d0d-f135-4822-afc1-6e60e7ffc726"
+					(reference "R19")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -1682,7 +1688,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "133d61d4-37cf-4728-b6ee-b675d856ce24")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR093"
 			(at 114.3 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -1742,7 +1748,13 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/b2e7c688-97e6-4dbf-9220-c8799c578f0a"
-					(reference "#PWR069")
+					(reference "#PWR093")
+					(unit 1)
+				)
+			)
+			(project "Haptics_Engine"
+				(path "/df097d0d-f135-4822-afc1-6e60e7ffc726"
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -1760,7 +1772,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d233ca8-30da-4f18-8f3c-6a2a41c56abd")
-		(property "Reference" "C47"
+		(property "Reference" "C36"
 			(at 240.03 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1824,114 +1836,13 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/b2e7c688-97e6-4dbf-9220-c8799c578f0a"
-					(reference "C47")
+					(reference "C36")
 					(unit 1)
 				)
 			)
-		)
-	)
-	(symbol
-		(lib_id "Driver_Haptic:DRV2605LDGS")
-		(at 179.07 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1f0ff3e7-b8a8-4f9d-b2d7-bf1ef7e6271f")
-		(property "Reference" "U8"
-			(at 181.2133 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "DRV2605LDGS"
-			(at 181.2133 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:VSSOP-10_3x3mm_P0.5mm"
-			(at 179.07 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/drv2605l.pdf"
-			(at 179.07 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Haptic driver for LRAs and ERMs with effect library, 2-5.2V, VSSOP-10"
-			(at 179.07 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "1d8130f2-3235-408b-85a7-9976b69460ed")
-		)
-		(pin "9"
-			(uuid "a2f190f9-1b5c-4164-9262-13238c2bbeaa")
-		)
-		(pin "5"
-			(uuid "2ff83078-4123-484c-898d-198c99f3f202")
-		)
-		(pin "8"
-			(uuid "5207ba66-6a70-4b0a-8176-aaebbf07116f")
-		)
-		(pin "6"
-			(uuid "832e2783-e7e4-4e2c-a799-6ef9d2b9629a")
-		)
-		(pin "7"
-			(uuid "cb1c5642-78c5-4405-8bce-6391ac1b849b")
-		)
-		(pin "1"
-			(uuid "0d51344f-b95f-4081-a257-188b7a8cd692")
-		)
-		(pin "4"
-			(uuid "10f10eba-2473-416e-8452-48b01789ab0e")
-		)
-		(pin "2"
-			(uuid "23b850d5-a72b-4ff2-a844-2512652dae5e")
-		)
-		(pin "10"
-			(uuid "5c7eb941-7b14-4201-9f4a-bb1f61e7ef4d")
-		)
-		(instances
-			(project "goHard_Null_Pointer_Mainboard_v02"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/b2e7c688-97e6-4dbf-9220-c8799c578f0a"
-					(reference "U8")
+			(project "Haptics_Engine"
+				(path "/df097d0d-f135-4822-afc1-6e60e7ffc726"
+					(reference "C57")
 					(unit 1)
 				)
 			)
@@ -1949,7 +1860,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "380e78d4-0876-49a7-8a75-7cc35080e125")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR097"
 			(at 179.07 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -2009,7 +1920,13 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/b2e7c688-97e6-4dbf-9220-c8799c578f0a"
-					(reference "#PWR0102")
+					(reference "#PWR097")
+					(unit 1)
+				)
+			)
+			(project "Haptics_Engine"
+				(path "/df097d0d-f135-4822-afc1-6e60e7ffc726"
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -2027,7 +1944,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "413b5f17-3dc0-4028-a647-226decc5ade7")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR096"
 			(at 179.07 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -2087,7 +2004,13 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/b2e7c688-97e6-4dbf-9220-c8799c578f0a"
-					(reference "#PWR0101")
+					(reference "#PWR096")
+					(unit 1)
+				)
+			)
+			(project "Haptics_Engine"
+				(path "/df097d0d-f135-4822-afc1-6e60e7ffc726"
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -2105,7 +2028,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "729c4526-c609-4e51-8037-a0d595b328a7")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR095"
 			(at 161.29 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -2165,7 +2088,13 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/b2e7c688-97e6-4dbf-9220-c8799c578f0a"
-					(reference "#PWR067")
+					(reference "#PWR095")
+					(unit 1)
+				)
+			)
+			(project "Haptics_Engine"
+				(path "/df097d0d-f135-4822-afc1-6e60e7ffc726"
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -2183,7 +2112,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "95bf5c93-4a83-4e69-9131-6397044fd311")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR0100"
 			(at 236.22 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -2243,7 +2172,13 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/b2e7c688-97e6-4dbf-9220-c8799c578f0a"
-					(reference "#PWR071")
+					(reference "#PWR0100")
+					(unit 1)
+				)
+			)
+			(project "Haptics_Engine"
+				(path "/df097d0d-f135-4822-afc1-6e60e7ffc726"
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -2261,7 +2196,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b0802228-57f4-42c3-a474-5566b6f13ee9")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR094"
 			(at 152.4 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -2321,7 +2256,13 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/b2e7c688-97e6-4dbf-9220-c8799c578f0a"
-					(reference "#PWR072")
+					(reference "#PWR094")
+					(unit 1)
+				)
+			)
+			(project "Haptics_Engine"
+				(path "/df097d0d-f135-4822-afc1-6e60e7ffc726"
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -2339,7 +2280,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c444b163-5c8e-4af5-85bb-9080caac6f8b")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR098"
 			(at 201.93 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -2399,7 +2340,13 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/b2e7c688-97e6-4dbf-9220-c8799c578f0a"
-					(reference "#PWR068")
+					(reference "#PWR098")
+					(unit 1)
+				)
+			)
+			(project "Haptics_Engine"
+				(path "/df097d0d-f135-4822-afc1-6e60e7ffc726"
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -2485,6 +2432,12 @@
 					(unit 1)
 				)
 			)
+			(project "Haptics_Engine"
+				(path "/df097d0d-f135-4822-afc1-6e60e7ffc726"
+					(reference "R20")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -2499,7 +2452,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cadbe9ea-fce5-430b-adbf-61b587b9633f")
-		(property "Reference" "C46"
+		(property "Reference" "C35"
 			(at 205.74 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2563,7 +2516,126 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/b2e7c688-97e6-4dbf-9220-c8799c578f0a"
-					(reference "C46")
+					(reference "C35")
+					(unit 1)
+				)
+			)
+			(project "Haptics_Engine"
+				(path "/df097d0d-f135-4822-afc1-6e60e7ffc726"
+					(reference "C56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Driver:DRV2605LDGS")
+		(at 179.07 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ef6d45df-ce11-4792-8e05-6c76bb891048")
+		(property "Reference" "U8"
+			(at 181.2133 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "DRV2605LDGS"
+			(at 181.2133 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-10_3x3mm_P0.5mm"
+			(at 179.07 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/drv2605l.pdf"
+			(at 179.07 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Haptic driver for LRAs and ERMs with effect library, 2-5.2V, TSSOP-10 (Texas DGS0010A / VSSOP)"
+			(at 179.07 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "233cbd3e-843f-4f41-83f4-aed92ed384c8")
+		)
+		(pin "1"
+			(uuid "af83ea46-7080-43d9-a351-77fa0ab547c2")
+		)
+		(pin "3"
+			(uuid "a3cb5356-9631-4638-9192-e1b840812877")
+		)
+		(pin "4"
+			(uuid "193fe605-432b-4f64-a094-33f26efa7492")
+		)
+		(pin "6"
+			(uuid "ff5761a8-7434-4445-896e-9e794febf935")
+		)
+		(pin "5"
+			(uuid "14ef2c5e-a59d-45a9-9395-786bba554ae1")
+		)
+		(pin "7"
+			(uuid "a96309b7-4629-46cc-9dba-d5d62c8b2dbe")
+		)
+		(pin "8"
+			(uuid "f8a87d30-cf8d-4e92-af29-b5687ef3736e")
+		)
+		(pin "9"
+			(uuid "1659f7eb-1086-4a2c-9031-9b125b4c3852")
+		)
+		(pin "10"
+			(uuid "1aa6f5fc-9190-4c34-b455-a5c7bc803205")
+		)
+		(instances
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/b2e7c688-97e6-4dbf-9220-c8799c578f0a"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+			(project "Haptics_Engine"
+				(path "/df097d0d-f135-4822-afc1-6e60e7ffc726"
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -2581,7 +2653,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f3848b88-b1cc-4836-b21a-5d3751dd29b6")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR099"
 			(at 236.22 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -2641,10 +2713,21 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/b2e7c688-97e6-4dbf-9220-c8799c578f0a"
-					(reference "#PWR070")
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
+			(project "Haptics_Engine"
+				(path "/df097d0d-f135-4822-afc1-6e60e7ffc726"
+					(reference "#PWR099")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
 		)
 	)
 )

@@ -1283,15 +1283,15 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "CD43NP-4R7MC"
+	(text "XGL4020-472MEC"
 		(exclude_from_sim no)
-		(at 180.34 83.82 0)
+		(at 182.118 83.566 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "4c56a393-9575-4629-960f-d57e9f86032c")
+		(uuid "55ccda66-39de-4b5a-9c08-80d972a377ee")
 	)
 	(text "Charge Rate:\n1C ~ LIPO/LI-ION Capacity (mAH * H = mA)\n\nR_prog = 700/I_bat\n\nR_prog	|	I_bat\n-------------------\n10k		|	80mA\n5k		|	140mA\n1.2k	|	580mA\n0.68k	|	1000mA"
 		(exclude_from_sim no)
@@ -2125,7 +2125,7 @@
 		)
 	)
 	(global_label "5V_IN"
-		(shape input)
+		(shape passive)
 		(at 55.88 63.5 180)
 		(fields_autoplaced yes)
 		(effects
@@ -2149,7 +2149,7 @@
 		)
 	)
 	(global_label "BAT_PLUS"
-		(shape input)
+		(shape passive)
 		(at 224.79 96.52 0)
 		(fields_autoplaced yes)
 		(effects
@@ -2197,7 +2197,7 @@
 		)
 	)
 	(global_label "5V_OUT"
-		(shape output)
+		(shape passive)
 		(at 55.88 69.85 180)
 		(fields_autoplaced yes)
 		(effects
@@ -2254,7 +2254,7 @@
 		(uuid "6a1ba4b9-8ab4-4f5a-b1db-52d386b3ae2e")
 	)
 	(hierarchical_label "5V_IN"
-		(shape input)
+		(shape passive)
 		(at 59.69 60.96 90)
 		(effects
 			(font
@@ -2265,7 +2265,7 @@
 		(uuid "6e2adc45-74ec-4a2a-a474-5c181ed22777")
 	)
 	(hierarchical_label "5V_OUT"
-		(shape output)
+		(shape passive)
 		(at 59.69 72.39 270)
 		(effects
 			(font
@@ -2276,7 +2276,7 @@
 		(uuid "6fc7ea70-059d-4887-a5f1-61e5b337dd60")
 	)
 	(hierarchical_label "GND"
-		(shape input)
+		(shape passive)
 		(at 198.12 120.65 0)
 		(effects
 			(font
@@ -2285,92 +2285,6 @@
 			(justify left)
 		)
 		(uuid "f1f142c7-c3e5-4940-bdef-60615d99a513")
-	)
-	(symbol
-		(lib_id "Device:L")
-		(at 181.61 91.44 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0728fbc8-d95b-4387-a497-517d1391a4fc")
-		(property "Reference" "L3"
-			(at 181.61 86.36 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7uH"
-			(at 181.61 88.9 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Funktroniks_KC:CD43"
-			(at 181.61 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 181.61 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Inductor"
-			(at 181.61 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3c4b5c86-0c0b-48ab-8548-af7b0c942b50")
-		)
-		(pin "2"
-			(uuid "478de3a2-4c33-4a68-bbff-e4d154ee9ac3")
-		)
-		(instances
-			(project "goHard_Null_Pointer_Mainboard_v02"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "L3")
-					(unit 1)
-				)
-			)
-			(project "LIPO_Manager_TP5410"
-				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
-					(reference "L1")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "Device:R_US")
@@ -2383,7 +2297,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c8a565a-bb0c-4a62-b6f3-09b73eac4412")
-		(property "Reference" "R8"
+		(property "Reference" "R11"
 			(at 113.03 98.806 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2445,7 +2359,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "R8")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -2469,7 +2383,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31e1a546-d8d6-4e9e-b609-af23bef25552")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR075"
 			(at 165.1 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -2529,7 +2443,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "#PWR026")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -2553,7 +2467,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48988a43-7c3d-44c8-9c3a-6df949294b7f")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR077"
 			(at 195.58 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -2613,7 +2527,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "#PWR025")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -2636,7 +2550,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "54d32c14-e4f4-41a6-957b-77bd42062660")
-		(property "Reference" "C51"
+		(property "Reference" "C26"
 			(at 212.09 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2700,7 +2614,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "C51")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -2724,7 +2638,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "56cd3b16-56bf-46c3-af81-cac895333e56")
-		(property "Reference" "C32"
+		(property "Reference" "C22"
 			(at 104.14 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2788,7 +2702,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "C32")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -2810,10 +2724,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6a0d6f73-51e1-47e3-8a53-ac584b3d2ad0")
-		(property "Reference" "D19"
-			(at 135.89 57.15 0)
+		(property "Reference" "D5"
+			(at 128.524 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2822,8 +2735,8 @@
 				)
 			)
 		)
-		(property "Value" "D"
-			(at 135.89 59.69 0)
+		(property "Value" "MBR120LSF"
+			(at 132.842 60.452 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2896,13 +2809,125 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "D19")
+					(reference "D5")
 					(unit 1)
 				)
 			)
 			(project "LIPO_Manager_TP5410"
 				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "D13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 127 99.06 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6e2a59cd-e416-491d-99ac-38074c34b4f6")
+		(property "Reference" "D3"
+			(at 127.254 101.854 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED_BLUE"
+			(at 127.254 104.394 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 127 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 127 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 127 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 127 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 127 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20d357da-21a3-4f60-b815-1ebf6c4b583b")
+		)
+		(pin "2"
+			(uuid "1ca27c11-b89a-4396-82af-46ba120eeb42")
+		)
+		(instances
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -2920,7 +2945,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "79003503-0cea-4a82-b1f1-9680f57a6a33")
-		(property "Reference" "C31"
+		(property "Reference" "C21"
 			(at 92.71 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2984,7 +3009,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "C31")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -3008,7 +3033,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "948926e4-f124-49b3-9c19-1067fb0b82d9")
-		(property "Reference" "C48"
+		(property "Reference" "C23"
 			(at 116.84 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3072,7 +3097,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "C48")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -3096,7 +3121,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "96192c17-1fd3-4d9c-ab49-53a461182aef")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR073"
 			(at 88.9 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -3156,7 +3181,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "#PWR023")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -3180,7 +3205,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a414f75-c785-4c19-814a-59e3248e6792")
-		(property "Reference" "C52"
+		(property "Reference" "C27"
 			(at 224.79 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3244,13 +3269,125 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "C52")
+					(reference "C27")
 					(unit 1)
 				)
 			)
 			(project "LIPO_Manager_TP5410"
 				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 127 93.98 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b79bdc62-b5eb-4aec-8b80-7a85ac26a74d")
+		(property "Reference" "D4"
+			(at 124.46 88.646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED_RED"
+			(at 124.46 91.186 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 127 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 127 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 127 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 127 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 127 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "169c581c-1a26-483d-a750-b6e1f3a0aee7")
+		)
+		(pin "2"
+			(uuid "163edba0-5155-4333-8b6b-e24439348651")
+		)
+		(instances
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -3268,7 +3405,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bbbda0aa-4c61-41a2-b796-b33344033de6")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR076"
 			(at 179.07 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -3328,7 +3465,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "#PWR024")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -3352,7 +3489,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c2852fd4-16b3-4c92-aa13-2a3fac7a28e3")
-		(property "Reference" "C49"
+		(property "Reference" "C24"
 			(at 182.88 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3416,7 +3553,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "C49")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -3440,7 +3577,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "de1f218c-b9b3-45bf-ac27-add1309998d9")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR074"
 			(at 139.7 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -3500,7 +3637,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "#PWR022")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -3522,10 +3659,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e4d87939-4f20-4d37-aa64-385de1d29c8c")
-		(property "Reference" "D20"
-			(at 147.32 56.7026 0)
+		(property "Reference" "D6"
+			(at 145.542 58.674 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3534,8 +3670,8 @@
 				)
 			)
 		)
-		(property "Value" "D"
-			(at 147.32 59.2426 0)
+		(property "Value" "MBR120LSF"
+			(at 149.86 60.706 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3608,13 +3744,93 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "D20")
+					(reference "D6")
 					(unit 1)
 				)
 			)
 			(project "LIPO_Manager_TP5410"
 				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "D14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 181.61 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e75a459c-1588-49e9-b1d4-5bb11aa1d302")
+		(property "Reference" "L3"
+			(at 181.61 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7uH"
+			(at 181.61 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_Coilcraft_XAL4020-XXX"
+			(at 181.61 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 181.61 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ff7f86ca-b659-46ee-9453-2117c4eb9138")
+		)
+		(pin "1"
+			(uuid "4225f42b-3d3e-404f-9bb5-cb23a47964a1")
+		)
+		(instances
+			(project "goHard_Null_Pointer_Mainboard_v02"
+				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
+					(reference "L3")
 					(unit 1)
 				)
 			)
@@ -3632,7 +3848,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ec934a8b-388d-4432-af6d-751d0a986a14")
-		(property "Reference" "C50"
+		(property "Reference" "C25"
 			(at 199.39 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3696,98 +3912,13 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "C50")
+					(reference "C25")
 					(unit 1)
 				)
 			)
 			(project "LIPO_Manager_TP5410"
 				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "C15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 127 99.06 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ee5b6dd4-434b-47e5-a03f-e28646f20799")
-		(property "Reference" "D18"
-			(at 127.508 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BLUE"
-			(at 127.508 102.108 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
-			(at 127 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 127 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 127 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a9874f5e-2560-48b0-8617-e9f631b3fdb8")
-		)
-		(pin "1"
-			(uuid "4d184ba7-85c2-4411-aab0-d651ed2dc0e4")
-		)
-		(instances
-			(project "goHard_Null_Pointer_Mainboard_v02"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "D18")
-					(unit 1)
-				)
-			)
-			(project "LIPO_Manager_TP5410"
-				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
-					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -3805,7 +3936,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f067c068-b837-47a1-8c6c-0b45e08fd795")
-		(property "Reference" "R9"
+		(property "Reference" "R12"
 			(at 142.24 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3869,98 +4000,13 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "R9")
+					(reference "R12")
 					(unit 1)
 				)
 			)
 			(project "LIPO_Manager_TP5410"
 				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
 					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 127 93.98 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fb69d36d-c4e8-4792-953c-0fe42caa2cce")
-		(property "Reference" "D17"
-			(at 127 89.408 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RED"
-			(at 127 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_0603_1608Metric"
-			(at 127 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 127 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 127 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0fb5f980-3720-4aeb-93c5-dbd12e89905a")
-		)
-		(pin "1"
-			(uuid "24920761-73a6-4763-a437-0f72f5667d70")
-		)
-		(instances
-			(project "goHard_Null_Pointer_Mainboard_v02"
-				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "D17")
-					(unit 1)
-				)
-			)
-			(project "LIPO_Manager_TP5410"
-				(path "/683f8369-d5e5-4ba1-8c65-36475814aae9"
-					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -3978,7 +4024,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe1f51c3-6d7c-4323-b90a-a096923d37e1")
-		(property "Reference" "U6"
+		(property "Reference" "U5"
 			(at 153.67 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4058,7 +4104,7 @@
 		(instances
 			(project "goHard_Null_Pointer_Mainboard_v02"
 				(path "/54a039ae-e321-483b-9be3-78200ac18002/797dea01-ce36-491c-8e1d-7e8670efe015"
-					(reference "U6")
+					(reference "U5")
 					(unit 1)
 				)
 			)
